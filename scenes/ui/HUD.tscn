@@ -1,0 +1,12 @@
+
+[gd_scene format=3]
+
+[node name="HUD" type="CanvasLayer"]
+
+[node name="SynergyPopup" type="Label" parent="."]
+text = "Synergy Activated!"
+visible = false
+
+[node name="Stats" type="Label" parent="."]
+text = "Hearts: 3  Armor: 0  Cash: 0"
+position = Vector2(10, 10)
